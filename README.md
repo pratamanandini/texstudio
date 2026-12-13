@@ -1,0 +1,3 @@
+# Texstudio
+
+Windows reference.
