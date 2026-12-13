@@ -123,3 +123,4 @@ Enable SyncTeX in Configure TeXstudio under Build, compile once with the option 
 Texstudio is developed by the Texstudio project and distributed under the GPL. Windows, MiKTeX, TeX Live, and BibTeX are the property of their respective owners. Feature names and dialog labels follow the current release and may differ slightly between versions.
 
 <!-- m:97ff5ac300 -->
+
